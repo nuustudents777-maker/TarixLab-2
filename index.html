@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b35">
+<title>TarixLab — O‘zbekistonning eng yangi tarixi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shade"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">T</span><span>Tarix<span class="gold">Lab</span><small>O‘ZBEKISTONNING ENG YANGI TARIXI</small></span></a>
+  <div class="top-note">Bilim — tarixdan boshlanadi</div>
+</header>
+<main class="container">
+  <section id="home" class="hero">
+    <div class="eyebrow">TARIXNI BIL · KELAJAKNI ANGLA</div>
+    <h1>O‘zbekiston<br><em>tarixi</em></h1>
+    <p>Bilimingizni sinang, savollarni takrorlang va imtihonga ishonch bilan tayyorlaning.</p>
+    <div class="stats"><div><b id="totalCount">—</b><span>Jami savol</span></div><div><b>50</b><span>Imtihon savoli</span></div><div><b>∞</b><span>Takrorlash</span></div></div>
+  </section>
+
+  <section class="cards" id="menu">
+    <button class="mode-card" id="allBtn"><span class="card-icon">▤</span><span class="card-title">Barcha savollar</span><span class="card-desc">Barcha testlarni ishlang, savollar xaritasi orqali jarayonni kuzating.</span><span class="card-action">Boshlash <b>→</b></span></button>
+    <button class="mode-card featured" id="examBtn"><span class="card-icon">✦</span><span class="card-title">Real imtihon</span><span class="card-desc">Tasodifiy tanlangan 50 ta savol bilan imtihon muhitini sinab ko‘ring.</span><span class="card-action">Imtihonni boshlash <b>→</b></span></button>
+  </section>
+
+  <section id="quiz" class="quiz hidden">
+    <div class="quiz-head">
+      <button class="back" id="backBtn">← Menyu</button>
+      <div class="mode-label" id="modeLabel">BARCHA SAVOLLAR</div>
+      <div class="progress-text" id="progressText">1 / 1</div>
+    </div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <div class="quiz-layout">
+      <article class="question-panel">
+        <div class="q-kicker">SAVOL <span id="qNumber">01</span></div>
+        <h2 id="questionText"></h2>
+        <div id="options" class="options"></div>
+        <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+        <div class="nav-buttons"><button id="prevBtn" class="secondary">← Oldingi</button><button id="nextBtn" class="primary">Keyingi →</button></div>
+      </article>
+      <aside class="map-panel">
+        <div class="map-title">SAVOLLAR XARITASI <span id="mapCount"></span></div>
+        <p>Ranglar: yechilgan, to‘g‘ri va noto‘g‘ri savollar.</p>
+        <div id="questionMap" class="question-map"></div>
+        <div class="legend"><span><i class="dot current"></i>Joriy</span><span><i class="dot done"></i>Javob berilgan</span><span><i class="dot right"></i>To‘g‘ri</span><span><i class="dot wrong"></i>Noto‘g‘ri</span></div>
+      </aside>
+    </div>
+  </section>
+  <section id="result" class="result hidden">
+    <div class="eyebrow">NATIJA</div><h2>Imtihon yakunlandi</h2>
+    <div class="score" id="score">0%</div>
+    <p id="resultText"></p>
+    <button class="primary" id="againBtn">Yana bir bor ishlash</button>
+    <button class="secondary" id="homeBtn">Bosh sahifa</button>
+  </section>
+  <footer>TarixLab <span>•</span> O‘zbekistonning eng yangi tarixi</footer>
+</main>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body></html>
