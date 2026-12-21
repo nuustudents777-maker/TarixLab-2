@@ -11,7 +11,7 @@
 <div class="shade"></div>
 <header class="topbar">
   <a class="brand" href="#"><span class="brand-mark">T</span><span>Tarix<span class="gold">Lab</span><small>O‘ZBEKISTONNING ENG YANGI TARIXI</small></span></a>
-  <div class="top-note">Bilim — tarixdan boshlanadi</div>
+  <button class="top-link" id="topMistakes">Xatolarim <b id="mistakeBadge">0</b></button>
 </header>
 <main class="container">
   <section id="home" class="hero">
@@ -24,6 +24,7 @@
   <section class="cards" id="menu">
     <button class="mode-card" id="allBtn"><span class="card-icon">▤</span><span class="card-title">Barcha savollar</span><span class="card-desc">Barcha testlarni ishlang, savollar xaritasi orqali jarayonni kuzating.</span><span class="card-action">Boshlash <b>→</b></span></button>
     <button class="mode-card featured" id="examBtn"><span class="card-icon">✦</span><span class="card-title">Real imtihon</span><span class="card-desc">Tasodifiy tanlangan 50 ta savol bilan imtihon muhitini sinab ko‘ring.</span><span class="card-action">Imtihonni boshlash <b>→</b></span></button>
+    <button class="mode-card mistake" id="mistakeCard"><span class="card-icon">✎</span><span class="card-title">Xatolarim</span><span class="card-desc">Test paytida adashgan savollaringiz shu yerda saqlanadi. Tahlil qiling va qayta ishlang.</span><span class="card-action">Ko‘rish <b>→</b></span></button>
   </section>
 
   <section id="quiz" class="quiz hidden">
@@ -49,11 +50,18 @@
       </aside>
     </div>
   </section>
+  <section id="mistakes" class="mistakes hidden">
+    <div class="quiz-head"><button class="back" id="mBackBtn">← Menyu</button><div class="mode-label">XATOLARIM</div><div></div></div>
+    <div class="m-stats"><div><b id="mCount">0</b><span>Xato savollar</span></div><div><b id="mRepeat">0</b><span>Takror xato (2+ marta)</span></div><div><b id="mAcc">—</b><span>Umumiy aniqlik</span></div></div>
+    <div class="m-actions"><button class="primary" id="mRetryBtn">Xatolarni qayta ishlash</button><button class="secondary" id="mClearBtn">Ro‘yxatni tozalash</button></div>
+    <div id="mList" class="m-list"></div>
+  </section>
   <section id="result" class="result hidden">
-    <div class="eyebrow">NATIJA</div><h2>Imtihon yakunlandi</h2>
+    <div class="eyebrow">NATIJA</div><h2 id="resultTitle">Imtihon yakunlandi</h2>
     <div class="score" id="score">0%</div>
     <p id="resultText"></p>
     <button class="primary" id="againBtn">Yana bir bor ishlash</button>
+    <button class="secondary" id="resMistakesBtn">Xatolarimni ko‘rish</button>
     <button class="secondary" id="homeBtn">Bosh sahifa</button>
   </section>
   <footer>TarixLab <span>•</span> O‘zbekistonning eng yangi tarixi</footer>

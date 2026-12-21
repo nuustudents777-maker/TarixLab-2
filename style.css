@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
 :root{--gold:#d9b56d;--ink:#102b35;--muted:#a8b8b7;--panel:rgba(9,29,36,.88)}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fffaf0;font-family:Manrope,Arial,sans-serif;position:relative;background:linear-gradient(90deg,rgba(5,17,23,.78) 0%,rgba(7,24,30,.62) 48%,rgba(8,23,29,.38) 100%),linear-gradient(0deg,rgba(5,17,23,.68),rgba(5,17,23,.12) 65%),url('assets/registan-bg.webp') center center/cover fixed no-repeat;background-color:#081b22}body::before{display:none}.shade{display:none}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fffaf0;font-family:Manrope,Arial,sans-serif;background:#081b22;position:relative}body::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,17,23,.86) 0%,rgba(7,24,30,.62) 40%,rgba(8,23,29,.2) 75%,rgba(8,23,29,.14) 100%),linear-gradient(0deg,rgba(5,17,23,.72),transparent 55%),url('assets/registan-bg.jpg') center 42%/cover no-repeat,url('assets/registan-bg.svg') center bottom/cover no-repeat}.shade{display:none}
 .topbar{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);border-bottom:1px solid #d9b56d55;background:rgba(5,20,26,.66);backdrop-filter:blur(14px);box-shadow:0 8px 30px #0003}
 .brand{display:flex;align-items:center;gap:12px;color:white;text-decoration:none;font-weight:800;font-size:21px;letter-spacing:.4px}.brand-mark{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--gold);color:var(--gold);font-family:'Playfair Display';font-size:25px}.gold{color:var(--gold)}.brand small{display:block;font-size:8px;letter-spacing:1.5px;color:#a8b8b7;margin-top:3px}.top-note{color:#d4c7a9;font-size:12px;letter-spacing:1px}
 .container{max-width:1180px;margin:auto;padding:40px 24px}.hero{padding:38px 0 35px;max-width:680px;text-shadow:0 3px 20px #0008}.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:800}.hero h1{font:800 clamp(48px,8vw,82px)/.98 'Playfair Display',serif;margin:18px 0}.hero h1 em{color:var(--gold);font-style:normal}.hero p{max-width:520px;color:#d0d9d5;line-height:1.8;font-size:15px}.stats{display:flex;gap:42px;margin-top:30px}.stats div{display:flex;flex-direction:column;gap:4px}.stats b{font:700 24px 'Playfair Display';color:var(--gold)}.stats span{font-size:10px;color:#aebcba;letter-spacing:1px;text-transform:uppercase}
@@ -10,4 +10,42 @@
 
 /* Registan-inspired details */
 .brand-mark{border-radius:3px;box-shadow:inset 0 0 0 3px #d9b56d18,0 0 18px #d9b56d18}.eyebrow,.mode-label,.q-kicker,.map-title{ text-shadow:0 2px 12px #0008}.hero h1{letter-spacing:-1.5px}.hero h1 em{ text-shadow:0 0 28px #d9b56d55}.progress{border-radius:10px;overflow:hidden;background:#ffffff2a}.progress div{box-shadow:0 0 12px #e5bf78}.option{border-radius:6px;background:rgba(255,255,255,.055)}.option:hover:not(:disabled){box-shadow:0 0 18px #d9b56d20}.feedback{border-radius:0 6px 6px 0}
-@media(max-width:800px){body{background-attachment:scroll;background-position:center center}.topbar{height:72px}}
+@media(max-width:800px){body::before{background:linear-gradient(180deg,rgba(5,17,23,.8) 0%,rgba(5,17,23,.36) 42%,rgba(5,17,23,.6) 100%),url('assets/registan-bg.jpg') 51% center/cover no-repeat,url('assets/registan-bg.svg') 62% bottom/cover no-repeat}.topbar{height:72px}}
+
+/* === Registon uslubi: firuza, ko‘k va oltin; Xatolarim === */
+.topbar{position:relative}
+.topbar::after{content:'';position:absolute;left:0;right:0;bottom:-7px;height:6px;background:repeating-linear-gradient(90deg,#1fa6a6 0 14px,#d9b56d 14px 16px,#12455e 16px 30px,#d9b56d 30px 32px)}
+.top-link{background:rgba(7,27,33,.55);border:1px solid #d9b56d77;color:#f3dfb2;padding:9px 16px;border-radius:5px;cursor:pointer;font:700 12px Manrope}
+.top-link:hover{background:#d9b56d22}.top-link b{background:var(--gold);color:#172a2c;border-radius:10px;padding:1px 8px;margin-left:6px;font-size:11px}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mode-card.mistake{background:linear-gradient(145deg,rgba(12,86,92,.88),rgba(8,35,42,.86));border-color:#3fbfb5aa}.mode-card.mistake .card-icon,.mode-card.mistake .card-action{color:#6fe0d2}
+.question-panel,.map-panel,.result,.m-item,.m-stats>div{border-top:3px solid #1fa6a6}
+.mistakes{margin:15px 0 45px}.m-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.m-stats>div{background:rgba(6,25,31,.86);border:1px solid #d9b56d55;border-radius:9px;padding:20px;backdrop-filter:blur(14px);display:flex;flex-direction:column;gap:6px}
+.m-stats b{font:700 32px 'Playfair Display';color:var(--gold)}.m-stats span{font-size:10px;letter-spacing:1px;color:#aebcba;text-transform:uppercase}
+.m-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.m-actions button:disabled{opacity:.45;cursor:default}
+.m-list{display:grid;gap:12px}.m-item{background:rgba(6,25,31,.86);border:1px solid #d9b56d44;border-radius:9px;padding:20px 22px;backdrop-filter:blur(14px)}
+.m-meta{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:#aebcba;margin-bottom:8px}.m-times{color:#e47e75;font-weight:800}
+.m-item h3{font:600 17px/1.55 'Playfair Display';margin:0 0 12px}
+.m-item p{margin:6px 0;font-size:13px;line-height:1.6;padding:8px 12px;border-left:3px solid;border-radius:0 6px 6px 0;background:#ffffff0b}.m-wrong{border-color:#e47e75}.m-right{border-color:#62c99a}
+.m-empty{text-align:center;color:#c4cfca;padding:40px 20px;background:rgba(6,25,31,.86);border:1px dashed #d9b56d55;border-radius:9px;line-height:1.7}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.m-stats b{font-size:24px}.m-stats>div{padding:14px}.top-link{padding:8px 12px}}
+
+/* === Telefon va kompyuter uchun moslashuv === */
+html{-webkit-text-size-adjust:100%}
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.topbar,.mode-card,.question-panel,.map-panel,.result,.m-item,.m-stats>div{-webkit-backdrop-filter:blur(12px)}
+@media(max-width:800px){
+.map-panel{order:0}
+.question-panel,.map-panel{padding:18px}
+.option{font-size:14px;padding:14px}
+.nav-buttons{gap:10px}.nav-buttons button{flex:1;min-height:46px}
+.quiz-head{flex-wrap:wrap}
+.hero h1{font-size:44px}
+.m-actions button{flex:1;min-height:44px}
+}
+@media(max-width:480px){
+.topbar{padding:0 14px}.brand{font-size:18px}.stats{gap:18px}
+.score{font-size:52px}.result{padding:30px 18px;margin:30px auto}
+.m-item{padding:16px}.m-item h3{font-size:16px}
+}
